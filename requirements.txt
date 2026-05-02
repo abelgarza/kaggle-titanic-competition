@@ -1,5 +1,7 @@
+dotenv
 kaggle
 #tensorflow
 tf-nightly
 pandas
 numpy
+#ollama
