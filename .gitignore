@@ -1,11 +1,20 @@
 .envrc
 .env
-.zip
-
-data/
-notes
+*.zip
 
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
-models/
+
+notes/
+
+# no subir data Kaggle ni generados
+data/*
+!data/.gitkeep
+!data/titanic/
+data/titanic/*
+!data/titanic/.gitkeep
+
+# no subir modelos entrenados
+models/*
+!models/.gitkeep
