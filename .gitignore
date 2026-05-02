@@ -5,3 +5,6 @@
 data/
 notes
 
+__pycache__/
+*.pyc
+.venv/

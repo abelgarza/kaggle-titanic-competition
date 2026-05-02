@@ -1,3 +1,5 @@
 kaggle
+#tensorflow
+tf-nightly
 pandas
 numpy
