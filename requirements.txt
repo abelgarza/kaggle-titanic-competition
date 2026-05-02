@@ -1,6 +1,6 @@
 python-dotenv
 kaggle
-tf-nightly
+tf-nightly-cpu
 pandas
 numpy
 scikit-learn
